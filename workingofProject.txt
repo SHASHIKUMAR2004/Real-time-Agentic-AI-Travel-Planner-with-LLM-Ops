@@ -1,0 +1,33 @@
+1.  Activate Your GPU Environment
+In your terminal, run:
+
+     "conda activate torchgpu"
+
+You should see your prompt change to:
+
+     (torchgpu) D:\major-demo\backend>
+
+(Or (C:\Users\shash\torchgpu) if that's your environment name.)
+
+
+2.  Start the Backend
+While your prompt shows the GPU environment is active, run:
+
+   "cd backend
+     uvicorn main:app --reload"
+
+This ensures all Python code (including PyTorch, transformers, etc.) uses the GPU-enabled libraries.
+
+
+3. Start the Frontend (in a separate terminal, can be any environment)
+This does not require the GPU environment.
+
+
+
+(.venv) C:\Users\shash>D:
+
+(.venv) D:\>cd major-demo
+
+(.venv) D:\major-demo>venv\Scripts\Activate
+
+(venv) D:\major-demo>uvicorn main:app --reload
