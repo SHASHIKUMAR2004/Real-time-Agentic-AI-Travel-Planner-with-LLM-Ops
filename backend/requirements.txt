@@ -1,14 +1,31 @@
-fastapi==0.104.1
-uvicorn==0.24.0
-requests==2.31.0
-python-dotenv==1.0.0
-torch==2.1.0
-torchvision==0.16.0
-diffusers==0.24.0
-transformers==4.35.0
-accelerate==0.24.0
-safetensors==0.4.0
-Pillow==10.0.1
-xformers==0.0.22
+# Web Framework
+fastapi==0.109.2
+uvicorn==0.27.1
+python-dotenv==1.0.1
+python-multipart==0.0.9
+httpx==0.27.0
+
+# Optional Flask APIs
+flask==2.3.3
+flask-cors==4.0.0
+
+# AI / ML
+torch==2.2.0
+torchvision==0.17.0
+diffusers==0.26.3
+transformers==4.38.2
+accelerate==0.27.2
+safetensors==0.4.2
 sentencepiece==0.1.99
 protobuf==3.20.3
+
+# Image Processing
+Pillow==10.2.0
+
+# Data Handling
+numpy==1.26.4
+pandas==2.2.1
+
+# API Clients
+requests==2.31.0
+openai==1.13.3
