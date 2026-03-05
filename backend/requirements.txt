@@ -1,31 +1,31 @@
 # Web Framework
-fastapi==0.109.2
-uvicorn==0.27.1
-python-dotenv==1.0.1
-python-multipart==0.0.9
-httpx==0.27.0
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+httpx
 
 # Optional Flask APIs
-flask==2.3.3
-flask-cors==4.0.0
+flask
+flask-cors
 
 # AI / ML
-torch==2.2.0
-torchvision==0.17.0
-diffusers==0.26.3
-transformers==4.38.2
-accelerate==0.27.2
-safetensors==0.4.2
-sentencepiece==0.1.99
-protobuf==3.20.3
+torch
+torchvision
+diffusers
+transformers
+accelerate
+safetensors
+sentencepiece
+protobuf
 
 # Image Processing
-Pillow==10.2.0
+Pillow
 
 # Data Handling
-numpy==1.26.4
-pandas==2.2.1
+numpy
+pandas
 
 # API Clients
-requests==2.31.0
-openai==1.13.3
+requests
+openai
